@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5f1">
+  <meta name="description" content="A Special note">
+  <title>A little note for you</title>
+  <style>
+    :root{color-scheme:light;--ink:#39332f;--muted:#827a74;--accent:#ad777a;--line:#e9e2dc;--paper:#fffdfa}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100svh;display:grid;place-items:safe center;padding:28px;background:#f8f5f1;color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+    .earrings{position:fixed;inset:0;overflow:hidden;pointer-events:none;color:#8e6d6a;opacity:.34;z-index:0}
+    .earring{position:absolute;width:66px;height:76px}
+    .earring.left{left:clamp(18px,9vw,140px);top:18%;transform:rotate(-8deg)}
+    .earring.right{right:clamp(18px,9vw,140px);bottom:15%;transform:rotate(8deg)}
+    .earring.top-right{right:clamp(30px,19vw,260px);top:9%;width:43px;height:50px;transform:rotate(12deg)}
+    .earring.bottom-left{left:clamp(30px,19vw,260px);bottom:8%;width:43px;height:50px;transform:rotate(-12deg)}
+    .earring.mid-left{left:3%;top:57%;width:37px;height:43px;transform:rotate(7deg)}
+    .earring.mid-right{right:3%;top:34%;width:37px;height:43px;transform:rotate(-7deg)}
+    .earring svg{width:100%;height:100%;overflow:visible}
+    .earring path,.earring circle,.earring polygon{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .earring .gem{fill:none}
+    main{position:relative;z-index:1;width:min(100%,680px)}
+    article{height:auto;min-height:min(76svh,780px);display:flex;flex-direction:column;justify-content:flex-start;padding:clamp(38px,6vw,58px) clamp(40px,8vw,76px) 78px;background:var(--paper);border:1px solid var(--line);overflow-wrap:anywhere}
+    .topline{width:34px;height:1px;margin:0 auto 30px;background:#c69b97}
+    h1{margin:0 0 26px;text-align:center;font-size:clamp(27px,6vw,36px);font-weight:400;line-height:1.25;letter-spacing:-.025em}
+    .message{margin:0;color:#514a45;font-size:17px;line-height:1.9}
+    .message p{margin:0 0 1.25em}
+    .message p:last-child{margin-bottom:0}
+    .signoff{margin:32px 0 0;color:var(--accent);font-size:16px;line-height:1.75;font-style:italic;white-space:pre-line}
+    @media(max-width:600px){.earrings{opacity:.42}.earring{width:48px;height:56px}.earring.left{left:-13px;top:10%}.earring.right{right:-13px;bottom:9%}.earring.top-right{right:-8px;top:21%;width:38px;height:44px}.earring.bottom-left{left:-8px;bottom:21%;width:38px;height:44px}.earring.mid-left,.earring.mid-right{display:none}}
+    @media(max-width:480px){body{padding:20px}article{min-height:72svh;padding:32px 28px 52px}.message{font-size:16px}}
+  </style>
+</head>
+<body>
+  <div class="earrings" aria-hidden="true">
+    <div class="earring left"><svg viewBox="0 0 76 76"><polygon class="gem" points="38,8 68,38 38,68 8,38"/></svg></div>
+    <div class="earring right"><svg viewBox="0 0 76 76"><polygon class="gem" points="38,8 68,38 38,68 8,38"/></svg></div>
+    <div class="earring top-right"><svg viewBox="0 0 76 76"><polygon class="gem" points="38,8 68,38 38,68 8,38"/></svg></div>
+    <div class="earring bottom-left"><svg viewBox="0 0 76 76"><polygon class="gem" points="38,8 68,38 38,68 8,38"/></svg></div>
+    <div class="earring mid-left"><svg viewBox="0 0 76 76"><polygon class="gem" points="38,8 68,38 38,68 8,38"/></svg></div>
+    <div class="earring mid-right"><svg viewBox="0 0 76 76"><polygon class="gem" points="38,8 68,38 38,68 8,38"/></svg></div>
+  </div>
+  <main>
+    <article aria-labelledby="recipient">
+      <div class="topline" aria-hidden="true"></div>
+      <h1 id="recipient">Hi Gaganashree,</h1>
+      <div class="message" id="message"><p>Your first paragraph goes here.</p><p>Your second paragraph goes here.</p><p>Your third paragraph goes here.</p></div>
+      <p class="signoff" id="signoff">With all my love,&#10;Your name</p>
+    </article>
+  </main>
+  <script>
+    // PERSONALIZE HERE: edit the recipient, message paragraphs, and signoff.
+    const note = {
+      recipient: "Hi Gaganashree,",
+      message: [
+	"I always wanted to talk to you ever since i had crush on you, but i couldn't because i waited for perfect time. now that you've left natwest, if not now i will never get an opportunity to convey whatever i'm feeling. i have accumulated whatever i want to say in this note and hope that this note won't make you uncomfortable at any point",
+        "It all started a fine Friday morning , when I first noticed you. it was very normal office day for me, sat in the shuttle to reach the office, Until you came in at your stop. I still remember you were wearing ethnic wear for office event as it was Krishna Janmashtami. You looked exquisite in that outfit, your smile, your eyes, your diamond shaped earrings everything still lives in my mind rent free, its one of the best moments till this day. I wanted to compliment you but I couldn’t because it seemed inappropriate at workplace. I somehow wanted to talk you and know more about you , but I didn’t even know you name by then. I started searching for your profile on LinkedIn and after few days after going through over 6000 profiles under NatWest, got your profile.",
+        "Now that I know your name, I was bit happy but still I don’t know how to initiate conversation with you, so I pinged you on linkedin reagrding job opportunities in your team just to use that as a topic to start the conversation whenever i get a chance in shuttle. i used to track your seat bookings in eptura engage( sorry for that ) and used to plan my office days on smae days. However, it didn’t work as I expected shuttle used to get full even before it reaches your stop. So i was hoping everyday that bus be empty with 1 seat at least at your stop. Thanks to god, 2 occurrences you actually got into the shuttle and also sat beside me. I felt so bad and wanted to start a conversation. But you plugged in the earphone and fell asleep both the time. There was no chance for me to start a conversation in the shuttle. Both occurrences I failed to make use of them. i even tried to talk to you in the 3rd floor cafeteria while you were waiting for your breakfast, but i could not because of professional boundaries. ",
+        "Over time, It's probably difficult to explain, but seeing you, even briefly, became something I quietly looked forward to. Whether it was in the shuttle or the cafeteria, whenver i spot you i used to get butterflies and made my day better. In November, for 2 weeks I was not able to spot your seat booking or you were not appearing to the office or the shuttle. I was left clueless, I didn’t know if you were on leave or if you were following different schedule. I was so demotivated by reaching office and to know that you did not come that day. Fortunately, one fine day in next week I spotted you in cafeteria directly. That was very random , I didn’t know that u came that day as we didn’t travel in same shuttle. I was very happy that day after seeing you and knowing that you would be regular from that day onwards.",
+        "Little did I know that it would be the last time I’ll ever see you again. My heart’s shattered knowing that you left NatWest. You were my only motivation to come to office, use shuttle service or even stay in this company for this long. I used to enjoy travelling to office just to get a glance of you. Your character, your dressing style, your hairstyle, those beautiful ears with earrings , every thing used to fill me with joy. I wanted to say all of this in person to you when we actually have good conversation but that day has become imaginary now. I know using LinkedIn to say this was inappropriate. But this was my only way to connect with you."
+      ],
+      signoff: "Thank you for reading through and i am extremely sorry if this note made uncomfortable. i had to to say this to you as i was carrying it with me over last few months"
+    };
+    document.querySelector('#recipient').textContent = note.recipient;
+    const messageElement = document.querySelector('#message');
+    const paragraphs = Array.isArray(note.message) ? note.message : String(note.message).split(/\n\s*\n/);
+    messageElement.replaceChildren(...paragraphs.map(text => {
+      const paragraph = document.createElement('p');
+      paragraph.textContent = text;
+      return paragraph;
+    }));
+    document.querySelector('#signoff').textContent = note.signoff;
+  </script>
+</body>
+</html>
